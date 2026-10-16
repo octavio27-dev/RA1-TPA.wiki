@@ -1,5 +1,3 @@
-```markdown
-# 5. Conclusiones y Recomendaciones
 
 ## Conclusiones
 1. Se diseñó e implementó exitosamente una solución web multiplataforma en 3 capas, demostrando la integración entre frontend nativo y un backend en Node.js.

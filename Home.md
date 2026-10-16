@@ -14,11 +14,11 @@ Bienvenido a la Wiki oficial del proyecto para la evaluación del **Resultado de
 ---
 
 ## Equipo de Trabajo y Roles
-Ramos Altamirano Kiara Zussety Paola** — Frontend (HTML5 & CSS3)
-Suarez Kong José D'Alessandro** — Interacción / JS Cliente (DOM & Fetch API)
-Vasquez Portal Junior Willy** — Backend con Node.js (Servidor Express & Rutas)
-Delgado Vidarte Lesly Anahí** — Analista de requisitos y diagramas (Historias de Usuario & Flujo)
-Chicoma Castillo Manuel Octavio** — Arquitectura y modelado UML (Casos de Uso & Capas)
+Ramos Altamirano Kiara Zussety Paola** — Frontend 
+Suarez Kong José D'Alessandro** — Interacción / JS Cliente 
+Vasquez Portal Junior Willy** — Backend con Node.js 
+Delgado Vidarte Lesly Anahí** — Analista de requisitos y diagramas 
+Chicoma Castillo Manuel Octavio** — Arquitectura y modelado UML
 
 ---
 
